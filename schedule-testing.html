@@ -283,15 +283,21 @@ function loadSessions() {
             const option = document.createElement("option");
 
             option.value =
-                session.date + " " + session.time;
+    session.location +
+    " | " +
+    session.date +
+    " | " +
+    session.time;
 
-            option.textContent =
-                session.date +
-                " • " +
-                session.time +
-                " (" +
-                session.remaining +
-                " seats remaining)";
+option.textContent =
+    session.location +
+    " • " +
+    session.date +
+    " • " +
+    session.time +
+    " (" +
+    session.remaining +
+    " seats remaining)";
 
             dropdown.appendChild(option);
 
