@@ -284,7 +284,7 @@ Register again<br><br>
 
   <script>
 
-function gradeQuiz() {
+async function gradeQuiz() {
 
     let score = 0;
 
@@ -324,16 +324,44 @@ function gradeQuiz() {
     const percent =
         score * 10;
 
-    if (percent >= 80) {
+if (percent >= 80) {
 
-        document.getElementById(
-            "results"
-        ).innerHTML =
-            "<strong>Congratulations!</strong> You passed with " +
-            percent +
-            "%.";
+ const email =
+ document.getElementById(
+ "parentEmail"
+ ).value;
 
-    }
+if (!email) {
+
+ document.getElementById(
+ "results"
+ ).innerHTML =
+ "<strong>Please enter your registration email address before submitting the assessment.</strong>";
+
+ return;
+
+}
+  
+await fetch(
+
+ "https://script.google.com/macros/s/AKfycbzdR4qjCm0k0TGHIcDgGpY03Ak9-J-24xO1CFbWY_sTrNT2TH7eC_xMTOmcK6VSKTTN/exec" +
+
+ "?action=trainingComplete" +
+
+ "&email=" +
+
+ encodeURIComponent(email)
+
+ );
+
+ document.getElementById(
+ "results"
+ ).innerHTML =
+ "<strong>Congratulations!</strong> You passed with " +
+ percent +
+ "%. Your training completion has been recorded.";
+
+}
 
     else {
 
