@@ -100,6 +100,76 @@ Testing site approval<br>
   Submit Assessment
 </button>   
 
+   <p id="results"></p>
+
+  <script>
+
+function gradeQuiz() {
+
+    let score = 0;
+
+    const answers = {
+
+        q1: "B",
+        q2: "D",
+        q3: "C",
+        q4: "C",
+        q5: "A",
+        q6: "B",
+        q7: "B",
+        q8: "A",
+        q9: "C",
+        q10: "C"
+
+    };
+
+    for (const question in answers) {
+
+        const selected =
+            document.querySelector(
+                `input[name="${question}"]:checked`
+            );
+
+        if (
+            selected &&
+            selected.value === answers[question]
+        ) {
+
+            score++;
+
+        }
+
+    }
+
+    const percent =
+        score * 10;
+
+    if (percent >= 80) {
+
+        document.getElementById(
+            "results"
+        ).innerHTML =
+            "<strong>Congratulations!</strong> You passed with " +
+            percent +
+            "%.";
+
+    }
+
+    else {
+
+        document.getElementById(
+            "results"
+        ).innerHTML =
+            "<strong>You scored " +
+            percent +
+            "%.</strong> A score of at least 80% is required. Please review the training and try again.";
+
+    }
+
+}
+
+</script>  
+
   <a class="back" href="index.html">← Return to Home Page</a>
 
 </div>
