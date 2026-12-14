@@ -125,7 +125,7 @@ Yes<br>
  <button
   type="button"
   onclick="gradeQuiz()">
-  Submit Assessment
+  Submit Agreement
 </button>   
 
    <p id="results"></p>
@@ -178,7 +178,7 @@ if (!email) {
  document.getElementById(
  "results"
  ).innerHTML =
- "<strong>Please enter your registration email address before submitting the assessment.</strong>";
+ "<strong>Please enter your registration email address before submitting the agreement.</strong>";
 
  return;
 
@@ -199,9 +199,7 @@ await fetch(
  document.getElementById(
  "results"
  ).innerHTML =
- "<strong>Congratulations!</strong> You passed with " +
- percent +
- "%. Your training completion has been recorded and your scheduling email will be sent.";
+ "<strong>Congratulations!</strong> Your training completion has been recorded and your scheduling email will be sent.";
 
 }
 
@@ -212,7 +210,7 @@ await fetch(
         ).innerHTML =
             "<strong>You scored " +
             percent +
-            "%.</strong> A score of at least 80% is required. Please review the training and try again.";
+            "%.</strong> Please review the training";
 
     }
 
