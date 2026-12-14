@@ -50,7 +50,7 @@ Parent Email Address
     
 <p>
 Before scheduling testing sessions, parents must complete
-the required ATLAS Parent Training and Assessment.
+the required ATLAS Parent Training.
 </p>
 
 <h3>Training Video</h3>
@@ -72,11 +72,10 @@ The training video will appear below.
 
 </div>
 
-<h3>Training Assessment</h3>
+<h3>Training Completion Agreement</h3>
 
 <p>
-A score of 80% is required before scheduling
-information will be released.
+Submission of this agreement is required before the scheduling code will be sent to your provided email.
 </p>
     
 
@@ -86,8 +85,7 @@ information will be released.
 
   <p>
 <strong>
-1. What must be completed before scheduling information
-will be provided?
+1. Does your student (or students) have an approved testing device? Check Here.
 </strong>
 </p>
 
@@ -95,191 +93,34 @@ will be provided?
   type="radio"
   name="q1"
   value="A">
-Student registration only<br>
+Yes<br>
 
 <input
   type="radio"
   name="q1"
   value="B">
-Parent training and assessment<br>
-
-<input
-  type="radio"
-  name="q1"
-  value="C">
-Device purchase<br>
-
-<input
-  type="radio"
-  name="q1"
-  value="D">
-Testing site approval<br>  
+No, but we understand that is is our responsibility to secure an approved device before their testing date.<br>
 
 <p>
 <strong>
-2. What score is required to successfully complete the Parent Training Assessment?
+2. Does your student's testing device have the Secure Browser installed? Download for your device here.
 </strong>
 </p>
 
 <input type="radio" name="q2" value="A">
-60%<br>
+Yes. <br>
 
 <input type="radio" name="q2" value="B">
-70%<br>
-
-<input type="radio" name="q2" value="C">
-75%<br>
-
-<input type="radio" name="q2" value="D">
-80%<br><br>
+No, but we understand that this is our responsibility and must be done before test day<br>
 
 <p>
 <strong>
-3. How many testing sessions are required for ATLAS?
+3. I understand that my student will have to complete 3 different testing sessions (Reading, Writing, Math) for testing to be complete. In order to allot enough time, I will make plans to be at 2 days of testing. 
 </strong>
 </p>
 
 <input type="radio" name="q3" value="A">
-One testing session<br>
-
-<input type="radio" name="q3" value="B">
-Two testing sessions<br>
-
-<input type="radio" name="q3" value="C">
-Three testing sessions<br>
-
-<input type="radio" name="q3" value="D">
-Four testing sessions<br><br>    
-
- <p>
-<strong>
-4. How will families receive scheduling information after successfully completing training?
-</strong>
-</p>
-
-<input type="radio" name="q4" value="A">
-Postal mail<br>
-
-<input type="radio" name="q4" value="B">
-Phone call<br>
-
-<input type="radio" name="q4" value="C">
-Email<br>
-
-<input type="radio" name="q4" value="D">
-Through the testing site<br><br>
-
-
-<p>
-<strong>
-5. What should families do before arriving for testing?
-</strong>
-</p>
-
-<input type="radio" name="q5" value="A">
-Ensure the student's testing device is supported, charged, and that the Secure Browser is installed<br>
-
-<input type="radio" name="q5" value="B">
-Purchase additional testing materials<br>
-
-<input type="radio" name="q5" value="C">
-Print testing tickets<br>
-
-<input type="radio" name="q5" value="D">
-Contact Cambium<br><br>
-
- <p>
-<strong>
-6. If a student has an approved accommodation need, what should the family do?
-</strong>
-</p>
-
-<input type="radio" name="q6" value="A">
-Inform the Test Administrator on testing day<br>
-
-<input type="radio" name="q6" value="B">
-Contact ADE to begin the accommodations request process<br>
-
-<input type="radio" name="q6" value="C">
-Bring documentation on testing day only<br>
-
-<input type="radio" name="q6" value="D">
-Request accommodations after testing begins<br><br>
-
-
-<p>
-<strong>
-7. Where will students complete ATLAS testing?
-</strong>
-</p>
-
-<input type="radio" name="q7" value="A">
-At home<br>
-
-<input type="radio" name="q7" value="B">
-At a regional testing site selected during scheduling<br>
-
-<input type="radio" name="q7" value="C">
-At ADE offices<br>
-
-<input type="radio" name="q7" value="D">
-At any public library<br><br>
-
-<p>
-<strong>
-8. What should families do if they have questions about the testing process?
-</strong>
-</p>
-
-<input type="radio" name="q8" value="A">
-Contact ADE or the designated testing contact<br>
-
-<input type="radio" name="q8" value="B">
-Wait until testing day<br>
-
-<input type="radio" name="q8" value="C">
-Contact Cambium directly<br>
-
-<input type="radio" name="q8" value="D">
-Skip the testing session<br><br>
-
-
-<p>
-<strong>
-9. What information will be included in the scheduling email?
-</strong>
-</p>
-
-<input type="radio" name="q9" value="A">
-Student grades<br>
-
-<input type="radio" name="q9" value="B">
-Test scores<br>
-
-<input type="radio" name="q9" value="C">
-A personalized scheduling link and instructions<br>
-
-<input type="radio" name="q9" value="D">
-Device serial numbers<br><br>
-
-
-<p>
-<strong>
-10. If a family does not pass the Parent Training Assessment on the first attempt, what may they do?
-</strong>
-</p>
-
-<input type="radio" name="q10" value="A">
-Wait until next year<br>
-
-<input type="radio" name="q10" value="B">
-Contact ADE for a waiver<br>
-
-<input type="radio" name="q10" value="C">
-Retake the assessment<br>
-
-<input type="radio" name="q10" value="D">
-Register again<br><br>    
+Yes<br>    
 
  <button
   type="button"
@@ -297,16 +138,10 @@ async function gradeQuiz() {
 
     const answers = {
 
-        q1: "B",
-        q2: "D",
-        q3: "C",
-        q4: "C",
-        q5: "A",
-        q6: "B",
-        q7: "B",
-        q8: "A",
-        q9: "C",
-        q10: "C"
+        q1: "A",
+        q2: "A","B",
+        q3: "A",
+
 
     };
 
