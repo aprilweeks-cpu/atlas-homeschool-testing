@@ -166,6 +166,27 @@ async function submitSchedule() {
                 "session3"
             ).value;
 
+        // Make sure all three sessions are selected
+if (!session1 || !session2 || !session3) {
+
+  document.getElementById("error-message").textContent =
+    "Please select all three testing sessions.";
+
+  button.disabled = false;
+  button.textContent = "Submit Schedule";
+
+  return;
+}
+
+// Prevent duplicate session selections
+if (!validateSelections()) {
+
+  button.disabled = false;
+  button.textContent = "Submit Schedule";
+
+  return;
+}
+
         const response =
             await fetch(
 
